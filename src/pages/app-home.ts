@@ -5,6 +5,8 @@ import { resolveRouterPath } from '../router';
 import '@shoelace-style/shoelace/dist/components/card/card.js';
 import '@shoelace-style/shoelace/dist/components/button/button.js';
 
+import '../components/hello-world';
+
 import { styles } from '../styles/shared-styles';
 
 @customElement('app-home')
@@ -127,6 +129,8 @@ export class AppHome extends LitElement {
               </li>
             </ul>
           </sl-card>
+
+          <hello-world name="Developer"></hello-world>
 
           <sl-button href="${resolveRouterPath('about')}" variant="primary">Navigate to About</sl-button>
         </div>
